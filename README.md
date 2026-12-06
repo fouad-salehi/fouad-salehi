@@ -3,7 +3,7 @@
 **Building developer tools, rendering engines, browser technologies, and open-source software.**
 From CLI utilities and web tooling to computer vision, physics simulation, and experimental rendering systems.
 
-Currently building **DMC Studio**, a Rust-powered 2D Physics & Animation Engine.
+Currently building **[DMC Studio](https://github.com/fouad-salehi/dmc-studio)**, a Rust-powered 2D Physics & Animation Engine.
 
 <p style="text-align: left; padding: 24px 12px; margin: 0;">
   <a href="https://instagram.com/fouad_salehi" style="text-decoration: none !important; border: none !important;"><img src="https://img.shields.io/badge/Instagram-black?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" style="vertical-align: middle;"></a>
